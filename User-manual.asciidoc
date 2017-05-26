@@ -4,11 +4,11 @@
 
 = Getting started =
 
-Obtain the detector as an executable jar [http://winglam2.web.engr.illinois.edu/tools/2014/dtdetector.zip here]  (Version of the tool on May 26 2017)
+Obtain the detector as an executable jar http://winglam2.web.engr.illinois.edu/tools/2014/dtdetector.zip[here]  (Version of the tool on May 26 2017)
 
 *Or* 
 
-Check out the [https://github.com/winglam/dtdetector source code] from the repository, and compile it yourself by running --- ant ---.
+Check out the https://github.com/winglam/dtdetector[source code] from the repository, and compile it yourself by running --- ant ---.
 
 Using the directory in the zip file, execute the following command to test it:
 
@@ -21,7 +21,7 @@ You should see a list of possible options to run the detector.  If there are any
 
 = Example - Dependent Tests in Crystal =
 
-Obtain the Crystal's trunk version and dependent libs [http://winglam2.web.engr.illinois.edu/tools/2014/crystal.zip here]. For convenience, I packed everything to reproduce the dependent tests in a single zip file.
+Obtain the Crystal's trunk version and dependent libs http://winglam2.web.engr.illinois.edu/tools/2014/crystal.zip[here]. For convenience, I packed everything to reproduce the dependent tests in a single zip file.
 
 Directly unzip the crystal.zip, and place the "crystal" directory into the directory where the `dtdetector` directory is placed.
 
