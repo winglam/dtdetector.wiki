@@ -2,7 +2,7 @@ Brief tutorial on how to use the dependent test detector
 
 = Getting started =
 
-Obtain the detector as an executable jar http://winglam2.web.engr.illinois.edu/tools/2014/dtdetector.zip[here]  (Version of the tool on May 26 2017)
+Obtain the detector as an executable jar http://winglam2.web.engr.illinois.edu/tools/2014/dtdetector.zip[here]  (Version of the tool on May 26, 2017).
 
 *Or* 
 
