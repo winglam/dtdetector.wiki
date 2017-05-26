@@ -1,4 +1,4 @@
-#summary User manual for some useful tools in dependent test detection.
+User manual for some useful tools in dependent test detection.
 
 = Finding Unit Tests =
 
