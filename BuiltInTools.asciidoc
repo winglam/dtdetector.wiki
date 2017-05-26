@@ -4,7 +4,7 @@ User manual for some useful tools in the dtdetector toolset.
 
 Perhaps this is the most useful built-in tool, which could extract a list of unit tests from a given jar or a dir.
 
-Type: `java -cp ./dtdetector/* edu.washington.cs.dt.tools.UnitTestFinder --help` to get a list of available options. You can contain the dtdetector directory from  http://winglam2.web.engr.illinois.edu/tools/2014/dtdetector.zip[here] (Version of the tool on May 26 2017).
+Type: `java -cp ./dtdetector/* edu.washington.cs.dt.tools.UnitTestFinder --help` to get a list of available options. You can contain the dtdetector directory from  http://winglam2.web.engr.illinois.edu/tools/2014/dtdetector.zip[here] (Version of the tool on May 26, 2017).
 
 == Some Useful Options ==
 
