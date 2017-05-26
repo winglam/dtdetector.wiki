@@ -1,6 +1,4 @@
-#summary Brief tutorial on how to use the dependent test detector
-
-<wiki:toc max_depth="3" />
+Brief tutorial on how to use the dependent test detector
 
 = Getting started =
 
@@ -65,4 +63,4 @@ You should find a file named *`crystal_reverse.txt`* containing X dependent test
 java -cp dtdetector/*:crystal/crystal.jar: edu.washington.cs.dt.main.Main --combination --k=2 --tests=crystal/crystal-orig-order --report=./crystal_combination.txt --minimize=true 
 ----
 
-It takes around 30 mins to finish and finds X dependent tests.
+After about 30 mins, you should find a file named *`crystal_combination.txt`* containing X dependent tests.
