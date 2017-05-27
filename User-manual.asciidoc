@@ -44,10 +44,10 @@ From the directory that contains the *`crystal`* and *`dtdetector`* directories,
 == Detecting dependent tests by isolation ==
 
 ----
-java -cp dtdetector/*:crystal/crystal.jar: edu.washington.cs.dt.main.Main --isolation --tests=crystal/crystal-orig-order --report=./crystal_isolation.txt --minimize=true
+java -cp dtdetector/*:crystal/crystal.jar: edu.washington.cs.dt.main.Main --isolate --tests=crystal/crystal-orig-order --report=./crystal_isolation.txt --minimize=true
 ----
 
-You should find a file named *`crystal_isolation.txt`* containing X dependent tests.
+You should find a file named *`crystal_isolation.txt`* containing 13 dependent tests.
 
 == Detecting dependent tests by reverse execution ==
 
@@ -55,7 +55,7 @@ You should find a file named *`crystal_isolation.txt`* containing X dependent te
 java -cp dtdetector/*:crystal/crystal.jar: edu.washington.cs.dt.main.Main --reverse --tests=crystal/crystal-orig-order --report=./crystal_reverse.txt --minimize=true 
 ----
 
-You should find a file named *`crystal_reverse.txt`* containing X dependent tests.
+You should find a file named *`crystal_reverse.txt`* containing 11 dependent tests.
 
 == Detecting dependent tests by exhaustive enumeration ==
 
@@ -63,4 +63,4 @@ You should find a file named *`crystal_reverse.txt`* containing X dependent test
 java -cp dtdetector/*:crystal/crystal.jar: edu.washington.cs.dt.main.Main --combination --k=2 --tests=crystal/crystal-orig-order --report=./crystal_combination.txt --minimize=true 
 ----
 
-After about 30 mins, you should find a file named *`crystal_combination.txt`* containing X dependent tests.
+After about 5 hours, you should find a file named *`crystal_combination.txt`* containing 17 dependent tests.
