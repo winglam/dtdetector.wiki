@@ -30,17 +30,19 @@ Type:
 java -cp ./dtdetector/*:./junittestsdata.jar edu.washington.cs.dt.tools.UnitTestFinder --pathOrJarFile=./junittestsdata.jar
 ----
 
-The above command extracts all JUnit 3 and 4 tests as below:
+The above command extracts the following JUnit 3 and 4 tests into a file called allunittests.txt.
 
 ----
-edu.washington.cs.dt.samples.SampleJUnit4Tests.aJUnit4_1
-edu.washington.cs.dt.samples.SampleJUnit4Tests.aJUnit4_2
-edu.washington.cs.dt.samples.SampleJUnit4Tests.aJUnit4_3
 edu.washington.cs.dt.samples.SampleJUnit3Tests.testJUnit3_1
 edu.washington.cs.dt.samples.SampleJUnit3Tests.testJUnit3_2
 edu.washington.cs.dt.samples.SampleJUnit3Tests.testJUnit3_3
+edu.washington.cs.dt.samples.SampleJUnit3Tests.testJUnit3_fail
+edu.washington.cs.dt.samples.SampleJUnit3Tests.testJUnit3_exception
+edu.washington.cs.dt.samples.SampleJUnit4Tests.aJUnit4_1
+edu.washington.cs.dt.samples.SampleJUnit4Tests.aJUnit4_3
+edu.washington.cs.dt.samples.SampleJUnit4Tests.aJUnit4_2
 ----
 
 *Note:* the above order is not-guaranteed. It completely depends on the class loading order implemented in a JVM.
 
-You will find different results when setting `--junit3and4=false` (only output JUnit 3 test cases), and `--junit4=true` (outputs both JUnit 3 and 4 test cases, the default behavior).
+You will find different results when setting `--junit3and4=false` (only outputs JUnit 3 test cases), and `--junit4=true` (outputs both JUnit 3 and 4 test cases, the default behavior).
