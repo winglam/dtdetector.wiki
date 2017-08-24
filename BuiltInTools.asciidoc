@@ -43,4 +43,4 @@ edu.washington.cs.dt.samples.SampleJUnit3Tests.testJUnit3_3
 
 *Note:* the above order is not-guaranteed. It completely depends on the class loading order implemented in a JVM.
 
-You will find different results when setting `--junit3and4=false`, and `--junit3=true`or `--junit4=true`.
+You will find different results when setting `--junit3and4=false`, and `--junit3=true` or `--junit4=true`.
